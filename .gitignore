@@ -1,0 +1,9 @@
+# Compiled object files
+*.o
+
+# Executables
+xml_parser
+
+# Build directories
+build/
+dist/
